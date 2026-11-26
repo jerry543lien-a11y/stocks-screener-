@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-26T20:55:21+08:00",
+  "repo": "jerry543lien-a11y/stocks-screener-apk",
+  "channels": {
+    "stable": {
+      "appVersion": "0.6.1-t",
+      "minShellVersion": "0.6.0-b05.1",
+      "assetName": "ChipScreener-runtime-0.6.1-t.zip",
+      "bundleUrl": "https://github.com/jerry543lien-a11y/stocks-screener-apk/releases/download/v0.6.1-t/ChipScreener-runtime-0.6.1-t.zip",
+      "shellDownloadUrl": "https://github.com/jerry543lien-a11y/stocks-screener-apk/releases/tag/v0.6.1-t",
+      "sha256": "7374c0b00ae9fccbcfb170eccbe0c1ed9ce1e0e07a18ab4d1999dff13e8b001e",
+      "sizeBytes": 699352,
+      "changelog": [
+        "V0.6.1-t 公開自動更新測試版"
+      ],
+      "publishedAt": "2026-11-26T20:55:21+08:00"
+    }
+  }
+}
